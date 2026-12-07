@@ -1,2 +1,2 @@
 nudge migration simulation trigger
-2026-12-07T08:29:13Z
+burst-1 2026-12-07T08:38:23Z
