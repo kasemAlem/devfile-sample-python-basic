@@ -29,6 +29,15 @@ spec:
     value: 5d
   - name: dockerfile
     value: docker/Dockerfile
+  taskRunSpecs:
+  - pipelineTaskName: build-container
+    stepSpecs:
+    - name: sbom-syft-generate
+      computeResources:
+        requests:
+          memory: 2Gi
+        limits:
+          memory: 8Gi
   pipelineSpec:
     description: |
       This pipeline is ideal for building demo container images from a Containerfile while maintaining trust after pipeline customization.
